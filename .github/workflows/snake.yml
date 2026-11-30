@@ -3,7 +3,7 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *" # Every day at midnight UTC
+    - cron: "0 0 * * *"
 
   workflow_dispatch:
 
@@ -17,13 +17,12 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate Snake SVG
+      - name: Generate Dark Snake SVG
         uses: Platane/snk@v3.5.0
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?palette=github-dark
 
       - name: Deploy Snake SVG
         uses: crazy-max/ghaction-github-pages@v4.2.0
