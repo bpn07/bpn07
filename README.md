@@ -1,4 +1,4 @@
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg" alt="GitHub Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/bpn07/bpn07/output/github-snake.svg" alt="GitHub Contribution Snake" />
 </p>
