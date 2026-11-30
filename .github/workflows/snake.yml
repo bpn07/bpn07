@@ -15,14 +15,17 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: write
 
     steps:
-      - name: Generate Dark Snake SVG
+      - name: Generate Neon Blue Snake SVGs
         uses: Platane/snk@v3.5.0
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?palette=github-dark
+            dist/github-snake.svg?palette=github-dark&color_snake=%2367E8FF&color_dots=%230D1B31,%231A3970,%23265DC7,%235D91FF,%2395F0FF
+            dist/github-snake-light.svg?palette=github-light&color_snake=%23006CC9&color_dots=%23E7F1FF,%23B8DFFF,%2378ACFF,%233C73E1,%231A3970
 
       - name: Deploy Snake SVG
         uses: crazy-max/ghaction-github-pages@v4.2.0
