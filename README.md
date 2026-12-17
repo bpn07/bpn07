@@ -2,49 +2,46 @@
   <img src="assets/profile-header.svg" width="100%" alt="Bipin Pathak · Senior Frontend Engineer" />
 </p>
 
-<p align="center">
-  <a href="https://bipin07.com.np/">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/bipin7/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://bipin07.com.np/#contact">Contact</a>
+I’m a frontend engineer based in Nepal. My everyday stack is **TypeScript, React, and Next.js**.
+
+## Stack & tools
+
+### Frontend
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&amp;logo=react&amp;logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=black" alt="Tailwind CSS" />
 </p>
 
-I’m a frontend engineer based in Nepal. I build web applications with **React, Next.js, and TypeScript**, with a focus on real-time ordering, document workflows, and operational dashboards.
+### State & data
 
-## Selected work
+<p align="left">
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" alt="Zustand" />
+  <img src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&amp;logo=redux&amp;logoColor=white" alt="Redux Toolkit" />
+  <img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=for-the-badge&amp;logo=reactquery&amp;logoColor=black" alt="TanStack Query" />
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&amp;logo=axios&amp;logoColor=white" alt="Axios" />
+  <img src="https://img.shields.io/badge/TanStack%20Table-172B4D?style=for-the-badge" alt="TanStack Table" />
+  <img src="https://img.shields.io/badge/WebSockets-155E75?style=for-the-badge" alt="WebSockets" />
+</p>
 
-### Restaurant Management System · Rabtik Limited
+### Forms & validation
 
-Built the frontend for checkout, kitchen operations, delivery, and collection, including live order tracking and branded interfaces for clients. The platform has served 10+ business clients and 1,000+ enrolled users.
+<p align="left">
+  <img src="https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=for-the-badge&amp;logo=reacthookform&amp;logoColor=white" alt="React Hook Form" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&amp;logo=zod&amp;logoColor=white" alt="Zod" />
+</p>
 
-**React · Next.js · TypeScript · WebSockets**
+### Build & workflow
 
-### CoS Document Scanner · Sai Avenue Limited
-
-Worked on a document submission flow for a recruitment portal that combines OCR extraction, real-time validation, and live preview.
-
-**React · Next.js · TypeScript · OCR**
-
-### Starnet · Milo Logic
-
-Helped build a shared workspace for brands and creators to create, manage, and promote marketing campaigns.
-
-**React · Next.js · Redux Toolkit · TanStack Query**
-
-### Marry Brown Admin · Milo Logic
-
-Helped build a multi-tenant dashboard for franchise operations, with outlet performance, supply chain management, and role-based access.
-
-**React · TypeScript · Redux Toolkit · TanStack Table**
-
-[Explore the full portfolio](https://bipin07.com.np/#work)
-
-## Public code
-
-- [Portfolio source](https://github.com/bpn07/bipin-portfolio)
-- [Shop.com](https://github.com/bpn07/shop.com) · Storefront built with React, Chakra UI, and Redux Toolkit
-- [Todo App](https://github.com/bpn07/todo-app-e-digital) · React and Vite app with task filters and local storage
+<p align="left">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&amp;logo=vite&amp;logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
+</p>
 
 ## GitHub activity
 
@@ -57,3 +54,5 @@ Helped build a multi-tenant dashboard for franchise operations, with outlet perf
     </picture>
   </a>
 </p>
+
+[LinkedIn](https://www.linkedin.com/in/bipin7/) · [Website](https://bipin07.com.np/)
