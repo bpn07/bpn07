@@ -2,7 +2,10 @@
   <img src="assets/profile-header.svg" width="100%" alt="Bipin Pathak · Senior Frontend Engineer" />
 </p>
 
-I’m a frontend engineer based in Nepal. My everyday stack is **TypeScript, React, and Next.js**.
+<p align="left">
+  <a href="https://www.linkedin.com/in/bipin7/"><img src="assets/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://bipin07.com.np/"><img src="assets/website.svg" alt="Website" /></a>
+</p>
 
 ## Stack & tools
 
@@ -54,5 +57,3 @@ I’m a frontend engineer based in Nepal. My everyday stack is **TypeScript, Rea
     </picture>
   </a>
 </p>
-
-[LinkedIn](https://www.linkedin.com/in/bipin7/) · [Website](https://bipin07.com.np/)
